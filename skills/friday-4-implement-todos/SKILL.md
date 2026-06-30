@@ -1,6 +1,6 @@
 ---
 name: friday-4-implement-todos
-description: Step 4 of the Friday workflow. Implement all TODOs marked with 'FRIDAY-TODO-STATUS: PENDING' across the codebase. Preserve existing code that has status DONE or no status. Implements function bodies, component logic, and business rules based on the todo steps. Use only when explicitly told to execute Step 4 of the Friday workflow.
+description: "Step 4 of the Friday workflow. Implement all TODOs marked with 'FRIDAY-TODO-STATUS: PENDING' across the codebase. Preserve existing code that has status DONE or no status. Implements function bodies, component logic, and business rules based on the todo steps. Use only when explicitly told to execute Step 4 of the Friday workflow."
 ---
 
 # Friday Step 4: Implement TODOs
