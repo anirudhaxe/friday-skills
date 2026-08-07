@@ -9,7 +9,7 @@ Create a comprehensive, visually rich PR review as a single self-contained HTML 
 
 ## Output format
 
-Write the output to a single `.html` file in the current working directory. Use a descriptive filename like `pr-review-{branch-or-pr-number}.html`. The HTML must be fully self-contained (CSS and JS inline, no external dependencies). Create the output in dark mode.
+Write the output to a single `.html` file in the current working directory. Use a descriptive filename like `pr-review-{branch-or-pr-number}.html`. The HTML must be fully self-contained (CSS and JS inline, no external dependencies). Create the output in dark mode (adjust colors of the elements like text etc if needed for good dark mode visibility).
 
 ## Structure
 
@@ -25,7 +25,11 @@ Every PR review HTML **must** include these sections in order:
 - Bullet list of key changes
 - 1-2 sentence risk assessment
 
-### 3. Severity-Coded Findings
+### 3. Flow
+- Make the user understand the flow of the changes done in the PR
+- Use text + visual depictions
+
+### 4. Severity-Coded Findings
 A table of all findings with color coding:
 - **🔴 Critical** (red) — Bugs, security issues, data loss
 - **🟡 Warning** (yellow/amber) — Logic concerns, performance, edge cases
@@ -34,7 +38,7 @@ A table of all findings with color coding:
 
 Each finding row: finding ID | severity | file:line | description | recommendation
 
-### 4. File-by-File Diff with Annotations
+### 5. File-by-File Diff with Annotations
 For each changed file:
 - File path header with change stats (++,--)
 - Render the **full diff** with:
@@ -45,7 +49,7 @@ For each changed file:
   - **Inline margin annotations** — numbered callouts in the left margin that map to findings in the previous section
 - Collapse very large unchanged sections (>5 lines) with a click-to-expand
 
-### 5. Discussion Points
+### 6. Discussion Points
 - Open questions or areas needing author clarification
 - Specific line references
 

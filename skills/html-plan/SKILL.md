@@ -9,7 +9,7 @@ Create a thorough implementation plan as a single self-contained HTML file. The 
 
 ## Output format
 
-Write the output to a single `.html` file in the current working directory. Use a descriptive filename like `plan-{feature-name}.html`. The HTML must be fully self-contained (no external dependencies, CSS and JS inline). Create the output in dark mode.
+Write the output to a single `.html` file in the current working directory. Use a descriptive filename like `plan-{feature-name}.html`. The HTML must be fully self-contained (no external dependencies, CSS and JS inline). Create the output in dark mode (adjust colors of the elements like text etc if needed for good dark mode visibility).
 
 ## Structure
 
