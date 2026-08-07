@@ -9,7 +9,7 @@ Create a comprehensive, visually rich PR review as a single self-contained HTML 
 
 ## Output format
 
-Write the output to a single `.html` file in the current working directory. Use a descriptive filename like `pr-review-{branch-or-pr-number}.html`. The HTML must be fully self-contained (CSS and JS inline, no external dependencies).
+Write the output to a single `.html` file in the current working directory. Use a descriptive filename like `pr-review-{branch-or-pr-number}.html`. The HTML must be fully self-contained (CSS and JS inline, no external dependencies). Create the output in dark mode.
 
 ## Structure
 
